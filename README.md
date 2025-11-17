@@ -10,13 +10,13 @@ There is a decay rate implemented within the game that causes each stat to go do
 The game saves the current bar stats upon closing which will be reloaded upon reopening the game.
 
 modules and libraries used:
-pygame
-random
-sys
+pygame,
+random,
+sys,
 json
 
 Third party documentation:
-Pygame: https://www.pygame.org/docs
-JSON: https://docs.python.org/3/library/json.html
-Sys: https://docs.python.org/3/library/sys.html
+Pygame: https://www.pygame.org/docs,
+JSON: https://docs.python.org/3/library/json.html,
+Sys: https://docs.python.org/3/library/sys.html,
 Random: https://www.w3schools.com/python/module_random.asp
